@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lambda Tech - Innovating the Future with Technology</title>
+    <meta name="description" content="Lambda Tech - Leading software company providing innovative web development, mobile apps, AI solutions, and cutting-edge technology services.">
+    <link rel="icon" type="image/png" href="img/1.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-inner">
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="img/1.png" alt="Lambda Tech logo" class="logo-img">
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link active">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#about" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#services" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#portfolio" class="nav-link">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#careers" class="nav-link">Careers</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#blog" class="nav-link">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contact" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="nav-close" id="nav-close">
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+                <div class="nav-btns">
+                    <div class="theme-toggle" id="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <div class="nav-toggle" id="nav-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <!-- Animated Background -->
+            <div class="hero-bg">
+                <div class="gradient-bg"></div>
+                <div class="mesh-overlay"></div>
+                <canvas id="particles-canvas"></canvas>
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+            
+            <!-- Hero Content -->
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="hero-title-line typing-text" data-text="Innovating the Future"></span>
+                            <span class="hero-title-line typing-text" data-text="with Technology" data-delay="2000"></span>
+                        </h1>
+                        <p class="hero-description fade-in-delayed">
+                            We transform ideas into powerful digital solutions that drive innovation and growth for businesses worldwide.
+                        </p>
+                        <div class="hero-buttons fade-in-delayed">
+                            <a href="#contact" class="btn btn-primary hero-btn-primary">
+                                <span>Get Started</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#services" class="btn btn-secondary hero-btn-secondary">
+                                <span>Explore Services</span>
+                                <i class="fas fa-play"></i>
+                            </a>
+                        </div>
+                        <div class="hero-stats fade-in-delayed">
+                            <div class="hero-stat">
+                                <div class="stat-number" data-target="250">0</div>
+                                <div class="stat-label">Projects</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="stat-number" data-target="150">0</div>
+                                <div class="stat-label">Clients</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="stat-number" data-target="8">0</div>
+                                <div class="stat-label">Years</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tech Visual Element -->
+                    <div class="hero-visual">
+                        <div class="tech-illustration">
+                            <div class="tech-cube">
+                                <div class="cube-face cube-front"></div>
+                                <div class="cube-face cube-back"></div>
+                                <div class="cube-face cube-right"></div>
+                                <div class="cube-face cube-left"></div>
+                                <div class="cube-face cube-top"></div>
+                                <div class="cube-face cube-bottom"></div>
+                            </div>
+                            <div class="orbit-rings">
+                                <div class="orbit orbit-1"></div>
+                                <div class="orbit orbit-2"></div>
+                                <div class="orbit orbit-3"></div>
+                            </div>
+                            <div class="floating-particles">
+                                <div class="particle particle-1"></div>
+                                <div class="particle particle-2"></div>
+                                <div class="particle particle-3"></div>
+                                <div class="particle particle-4"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <span class="scroll-text">Scroll to explore</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Lambda Tech</h2>
+                    <p class="section-subtitle">We blend strategy, design, and engineering to build products people love.</p>
+                </div>
+
+                <div class="about-modern">
+                    <div class="about-media">
+                        <div class="about-badge">Trusted by 150+ brands</div>
+                        <div class="about-vid">
+                            <img src="img/images.jfif" alt="Lambda Tech" class="about-hero-img">
+                            <button class="about-play" aria-label="Play showcase">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <ul class="about-highlights">
+                            <li><i class="fas fa-shield-check"></i> ISO-grade security practices</li>
+                            <li><i class="fas fa-rocket"></i> Performance-first engineering</li>
+                            <li><i class="fas fa-handshake"></i> Partner, not just a vendor</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-details">
+                        <h3>From idea to impact</h3>
+                        <p>We craft scalable platforms and delightful experiences that accelerate your roadmap. Our cross-functional teams work alongside you to discover opportunities, de-risk bets, and ship faster.</p>
+
+                        <div class="about-pills">
+                            <span class="pill">Web & Mobile</span>
+                            <span class="pill">AI & Automation</span>
+                            <span class="pill">Cloud & DevOps</span>
+                            <span class="pill">Product Design</span>
+                        </div>
+
+                        <div class="about-metrics">
+                            <div class="metric">
+                                <span class="metric-number stat-number" data-target="8">0</span>
+                                <span class="metric-label">Years</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-number stat-number" data-target="250">0</span>
+                                <span class="metric-label">Projects</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-number stat-number" data-target="150">0</span>
+                                <span class="metric-label">Clients</span>
+                            </div>
+                        </div>
+
+                        <div class="about-cta">
+                            <a href="#contact" class="btn btn-primary"><span>Start a project</span><i class="fas fa-arrow-right"></i></a>
+                            <a href="#portfolio" class="btn btn-secondary"><span>See our work</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-values modern">
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fas fa-bullseye"></i></div>
+                        <h3>Mission</h3>
+                        <p>Empower organizations with elegant, resilient software that scales with ambition.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fas fa-eye"></i></div>
+                        <h3>Vision</h3>
+                        <p>Build the most trusted product engineering partner for modern companies.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fas fa-heart"></i></div>
+                        <h3>Principles</h3>
+                        <p>Outcome-focused, craftsmanship, transparency, and long-term partnership.</p>
+                    </div>
+                </div>
+
+                <!-- Team Section -->
+                <div class="team-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Meet Our Team</h2>
+                        <p class="section-subtitle">The brilliant minds behind our innovative solutions</p>
+                    </div>
+                    <div class="team-grid">
+                        <!-- Top Row - 2 Cards -->
+                        <div class="team-card top-row">
+                            <div class="team-image">
+                                <img src="img/mirza.jfif" alt="Alex Chen" class="team-img">
+                            </div>
+                            <h3 class="team-name"> Muhammad Mirza</h3><code></code>
+                            <p class="team-role">.........</p>
+                        </div>
+                        <div class="team-card top-row">
+                            <div class="team-image">
+                                <img src="img/hanzla.jfif" alt="Sarah Johnson" class="team-img">
+                            </div>
+                            <h3 class="team-name">Muhammad Hanzla</h3>
+                            <p class="team-role">..........</p>
+                        </div>
+                        
+                        <!-- Bottom Row - 3 Cards -->
+                        <div class="team-card bottom-row">
+                            <div class="team-image">
+                                <img src="img/saadat.jfif" alt="Michael Rodriguez" class="team-img">
+                            </div>
+                            <h3 class="team-name">Muhammad Saadat</h3>
+                            <p class="team-role">...........</p>
+                        </div>
+                        <div class="team-card bottom-row">
+                            <div class="team-image">
+                                <img src="img/44.jfif " alt="Emily Watson" class="team-img">
+                            </div>
+                            <h3 class="team-name">Muhammad Tayyab</h3>
+                            <p class="team-role">............</p>
+                        </div>
+                        <div class="team-card bottom-row">
+                            <div class="team-image">
+                                <img src="img/saadat.jfif" alt="David Kim" class="team-img">
+                            </div>
+                            <h3 class="team-name">Saadat Bhai</h3>
+                            <p class="team-role">.............</p>
+                        </div>
+                        <div class="team-card bottom-row">
+                            <div class="team-image">
+                                <img src="img/33.png" alt="James Wilson" class="team-img">
+                            </div>
+                            <h3 class="team-name">Irfan Number Dar</h3>
+                            <p class="team-role">Web Developer</p>
+                        </div>
+                        
+                    </div>
+                </div>
+                 <div class="irfan">
+                    <img src="img/team.jfif" alt="width"100% height="400px">
+                        </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Services</h2>
+                    <p class="section-subtitle">Comprehensive technology solutions for your business needs</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Custom web applications built with cutting-edge technologies for optimal performance and user experience.</p>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Mobile Apps</h3>
+                        <p>Native and cross-platform mobile applications that deliver exceptional user experiences across all devices.</p>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>AI Solutions</h3>
+                        <p>Intelligent automation and machine learning solutions to optimize your business processes and decision-making.</p>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>Cloud Computing</h3>
+                        <p>Scalable cloud infrastructure and migration services to enhance your business agility and reduce costs.</p>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Cybersecurity</h3>
+                        <p>Comprehensive security solutions to protect your digital assets and ensure business continuity.</p>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>User-centered design solutions that create intuitive and engaging digital experiences for your customers.</p>
+                        <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Portfolio</h2>
+                    <p class="section-subtitle">Discover our latest projects and innovative solutions</p>
+                </div>
+                
+                <!-- Portfolio Filter -->
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-th"></i>
+                        <span>All Projects</span>
+                    </button>
+                    <button class="filter-btn" data-filter="web">
+                        <i class="fas fa-globe"></i>
+                        <span>Web Apps</span>
+                    </button>
+                    <button class="filter-btn" data-filter="mobile">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Mobile</span>
+                    </button>
+                    <button class="filter-btn" data-filter="ai">
+                        <i class="fas fa-brain"></i>
+                        <span>AI & ML</span>
+                    </button>
+                    <button class="filter-btn" data-filter="cloud">
+                        <i class="fas fa-cloud"></i>
+                        <span>Cloud</span>
+                    </button>
+                </div>
+                
+                <!-- Portfolio Grid -->
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <div class="portfolio-card" data-category="web">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="portfolio-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-header">
+                                <h3>E-Commerce Platform</h3>
+                                <div class="portfolio-actions">
+                                    <button class="action-btn" data-action="view" data-project="ecommerce">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" data-action="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Modern e-commerce solution with advanced features, secure payments, and seamless user experience.</p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-user"></i>
+                                    <span>RetailCorp</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-card" data-category="mobile">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <div class="portfolio-tags">
+                                <span class="tag">Flutter</span>
+                                <span class="tag">Firebase</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-header">
+                                <h3>HealthCare App</h3>
+                                <div class="portfolio-actions">
+                                    <button class="action-btn" data-action="view" data-project="healthcare">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" data-action="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Revolutionary patient management system with telemedicine features and real-time health monitoring.</p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-user"></i>
+                                    <span>MediTech</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-card" data-category="ai">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="fas fa-chart-network"></i>
+                            </div>
+                            <div class="portfolio-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">TensorFlow</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-header">
+                                <h3>AI Analytics Dashboard</h3>
+                                <div class="portfolio-actions">
+                                    <button class="action-btn" data-action="view" data-project="ai-analytics">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" data-action="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Intelligent business analytics platform with predictive insights and machine learning capabilities.</p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>2024</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-user"></i>
+                                    <span>DataCorp</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-card" data-category="web">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <div class="portfolio-tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Express</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-header">
+                                <h3>Finance Management</h3>
+                                <div class="portfolio-actions">
+                                    <button class="action-btn" data-action="view" data-project="finance">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" data-action="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Comprehensive financial tracking and management solution with advanced reporting features.</p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>2023</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-user"></i>
+                                    <span>FinanceFirst</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-card" data-category="mobile">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="portfolio-tags">
+                                <span class="tag">React Native</span>
+                                <span class="tag">GraphQL</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-header">
+                                <h3>Learning Management</h3>
+                                <div class="portfolio-actions">
+                                    <button class="action-btn" data-action="view" data-project="learning">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" data-action="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Interactive educational platform with personalized learning paths and progress tracking.</p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>2023</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-user"></i>
+                                    <span>EduTech</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-card" data-category="cloud">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <div class="portfolio-tags">
+                                <span class="tag">AWS</span>
+                                <span class="tag">Kubernetes</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-header">
+                                <h3>Cloud Infrastructure</h3>
+                                <div class="portfolio-actions">
+                                    <button class="action-btn" data-action="view" data-project="cloud">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" data-action="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="portfolio-description">Scalable cloud infrastructure solution with auto-scaling and robust security features.</p>
+                            <div class="portfolio-stats">
+                                <div class="stat">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>2023</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-user"></i>
+                                    <span>CloudNext</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Modal -->
+                <div class="portfolio-modal" id="portfolio-modal">
+                    <div class="modal-backdrop" id="modal-backdrop"></div>
+                    <div class="modal-content">
+                        <button class="modal-close" id="modal-close">
+                            <i class="fas fa-times"></i>
+                        </button>
+                        <div class="modal-body" id="modal-body">
+                            <!-- Dynamic content will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Careers Section -->
+        <section class="careers section" id="careers">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Join Our Team</h2>
+                    <p class="section-subtitle">Be part of the future of technology innovation</p>
+                </div>
+                <div class="careers-content">
+                    <div class="careers-text">
+                        <h3>Why Work with Lambda Tech?</h3>
+                        <ul class="careers-benefits">
+                            <li><i class="fas fa-check"></i> Competitive salary and benefits</li>
+                            <li><i class="fas fa-check"></i> Flexible work arrangements</li>
+                            <li><i class="fas fa-check"></i> Professional development opportunities</li>
+                            <li><i class="fas fa-check"></i> Cutting-edge technology projects</li>
+                            <li><i class="fas fa-check"></i> Collaborative team environment</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Apply Now</a>
+                    </div>
+                    <div class="careers-openings">
+                        <h3>Current Openings</h3>
+                        <div class="job-card">
+                            <h4>Senior Full Stack Developer</h4>
+                            <p>Remote • Full Time</p>
+                            <span class="job-tag">React</span>
+                            <span class="job-tag">Node.js</span>
+                            <span class="job-tag">AWS</span>
+                        </div>
+                        <div class="job-card">
+                            <h4>UI/UX Designer</h4>
+                            <p>Remote • Full Time</p>
+                            <span class="job-tag">Figma</span>
+                            <span class="job-tag">Adobe</span>
+                            <span class="job-tag">Prototyping</span>
+                        </div>
+                        <div class="job-card">
+                            <h4>DevOps Engineer</h4>
+                            <p>Remote • Full Time</p>
+                            <span class="job-tag">Docker</span>
+                            <span class="job-tag">Kubernetes</span>
+                            <span class="job-tag">CI/CD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="blog section" id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Latest Insights</h2>
+                    <p class="section-subtitle">Stay updated with the latest technology trends and insights</p>
+                </div>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <div class="blog-placeholder">
+                                <i class="fas fa-newspaper"></i>
+                            </div>
+                            <div class="blog-category">Technology</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3>The Future of AI in Software Development</h3>
+                            <p>Exploring how artificial intelligence is revolutionizing the way we build and deploy software applications.</p>
+                            <div class="blog-meta">
+                                <span class="blog-date">March 15, 2025</span>
+                                <span class="blog-read-time">5 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <div class="blog-placeholder">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <div class="blog-category">Cloud</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3>Cloud Migration Best Practices</h3>
+                            <p>A comprehensive guide to successfully migrating your business applications to the cloud infrastructure.</p>
+                            <div class="blog-meta">
+                                <span class="blog-date">March 10, 2025</span>
+                                <span class="blog-read-time">7 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <div class="blog-placeholder">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="blog-category">Security</div>
+                        </div>
+                        <div class="blog-content">
+                            <h3>Cybersecurity Trends in 2025</h3>
+                            <p>Understanding the evolving cybersecurity landscape and how to protect your business from emerging threats.</p>
+                            <div class="blog-meta">
+                                <span class="blog-date">March 5, 2025</span>
+                                <span class="blog-read-time">6 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Ready to start your next project? Let's talk</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Address</h4>
+                                <p>123 Tech Street, Innovation District<br>San Francisco, CA 94105</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+1234567890">+92 3224545241</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p><a href="mailto:hello@lambdatech.com">hello@lambdatech.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-social">
+                            <h4>Follow Us</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <span class="form-error" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            <span class="form-error" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                            <span class="form-error" id="subject-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="6" required></textarea>
+                            <span class="form-error" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0197384705854!2d-122.40641684921625!3d37.78539597975592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085807c3c4e8d61%3A0x3f7c9dde1d47e2c8!2s123%20Main%20St%2C%20San%20Francisco%2C%20CA%2094105%2C%20USA!5e0!3m2!1sen!2sus!4v1647123456789!5m2!1sen!2sus" 
+                            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="img/1.png" alt="Lambda Tech logo" class="logo-img">
+                    </div>
+                    <p>Innovating the future with cutting-edge technology solutions that transform businesses worldwide.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                        <li><a href="#">AI Solutions</a></li>
+                        <li><a href="#">Cloud Computing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter for the latest updates and insights.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Lambda Tech. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
